@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\bin\Debug\AbrantesRegistrationForm.exe.config
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\bin\Debug\AbrantesRegistrationForm.exe
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\bin\Debug\AbrantesRegistrationForm.pdb
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.Properties.Resources.resources
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.csproj.GenerateResource.cache
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.exe
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.pdb
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.registrationForm.resources
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.mainForm.resources
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\AbrantesRegistrationForm.savedUserForm.resources
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\source\repos\AbrantesRegistrationForm\AbrantesRegistrationForm\obj\Debug\Abrantes.79CD65B6.Up2Date
