@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.MainMenu.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.adVerForm.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.BallotForm.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.Properties.Resources.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.Voter_Register_Form.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.csproj.GenerateResource.cache
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\bin\Debug\VotingSystemM4.exe.config
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\bin\Debug\VotingSystemM4.exe
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\bin\Debug\VotingSystemM4.pdb
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.exe
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.pdb
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.configureCandidatesForm.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.POGrid.resources
+C:\Users\User\source\repos\VotingSystemM4\VotingSystemM4\obj\Debug\VotingSystemM4.DataExport.resources
