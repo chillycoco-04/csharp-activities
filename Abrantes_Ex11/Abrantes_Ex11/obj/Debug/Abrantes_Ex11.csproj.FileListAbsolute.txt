@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\bin\Debug\Abrantes_Ex11.exe.config
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\bin\Debug\Abrantes_Ex11.exe
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\bin\Debug\Abrantes_Ex11.pdb
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.Form1.resources
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.Properties.Resources.resources
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.exe
+C:\Users\User\source\repos\Abrantes_Ex11\Abrantes_Ex11\obj\Debug\Abrantes_Ex11.pdb

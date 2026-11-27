@@ -1,0 +1,20 @@
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.exe.config
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.exe
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.pdb
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.Form1.resources
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.Properties.Resources.resources
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.exe
+C:\Users\User\source\repos\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.pdb
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.exe.config
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.exe
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\bin\Debug\Abrantes_ShoppingList.pdb
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.Form1.resources
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.Properties.Resources.resources
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.GenerateResource.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.exe
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\Abrantes_ShoppingList\Abrantes_ShoppingList\obj\Debug\Abrantes_ShoppingList.pdb

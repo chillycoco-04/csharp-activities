@@ -1,0 +1,20 @@
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.exe.config
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.exe
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.pdb
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.Form1.resources
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.Properties.Resources.resources
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.GenerateResource.cache
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.exe
+C:\Users\User\source\repos\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.pdb
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.exe.config
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.exe
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\bin\Debug\AbrantesCalculator.pdb
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.Form1.resources
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.Properties.Resources.resources
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.GenerateResource.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.exe
+C:\Users\User\Desktop\to feature projects\Soft Des Act & Final Project\AbrantesCalculator\AbrantesCalculator\obj\Debug\AbrantesCalculator.pdb
